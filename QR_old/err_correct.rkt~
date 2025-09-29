@@ -1,0 +1,6 @@
+#lang racket
+(require "utils/utf-8.rkt")
+
+(define sample_text "Hello, World!")
+
+(try-encode (string->utf8 sample_text))
